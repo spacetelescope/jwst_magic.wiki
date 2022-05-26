@@ -1,4 +1,4 @@
-## Maintainer notes written by Shannon Osborne on 05/26/2022
+**Written by Shannon Osborne on 05/26/2022**
 
 ### MAGIC owner responsibilities
 - Update the code
