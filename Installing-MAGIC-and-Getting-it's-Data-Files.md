@@ -3,7 +3,9 @@
 Note that this information expands on the basic installation notes from the README.md file in this repository with specific information on downloading the files. But the installation notes in the README should still be folllowed (e.g. confirming that the jwst-fgs-countrate tool must be installed).
 
 ### Information on how to install the repository with all it's relevant data
-- In a terminal where you want your magic repository to be (probably the same place as before), type:
+- Make a new conda environment if you want (see README)
+- Install jwst-fgs-counrate tool if it's not already installed (see README)
+- In a terminal where you want your magic repository to be, type:
   - `$ git clone git@github.com:spacetelescope/jwst_magic.git`
   - Once the clone is complete, you will need to re-install the package by typing:
   - `$ cd jwst_magic`
